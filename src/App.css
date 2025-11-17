@@ -1,0 +1,73 @@
+/* --- Body & Full Centering --- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh; /* ensures full viewport height */
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  background-color: #bdd6ea; /* white background */
+  color: #000000; /* black text */
+}
+
+/* Limit content width for readability */
+div#root {
+  width: 90%; 
+  max-width: 800px;
+}
+
+/* --- Header Section --- */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+/* --- Section Styling --- */
+section {
+  background-color: #a8c4d9; /* white section */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* subtle shadow */
+  text-align: left; /* keeps text aligned left for sections */
+}
+
+/* Alternate section colors (optional) */
+section:nth-of-type(odd) {
+  background-color: #a8c4d9;
+}
+
+/* --- Headings --- */
+h2 {
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #000000;
+  margin: 5px 0;
+}
+
+/* --- Paragraphs --- */
+p {
+  color: #000000;
+  margin: 5px 0;
+}
+
+/* --- Movie Item Container (optional for spacing) --- */
+section div {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
